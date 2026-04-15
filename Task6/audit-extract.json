@@ -1,0 +1,6695 @@
+[
+  {
+    "timestamp": "2026-04-15T16:59:57.690899Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "delete",
+    "resource": "leases",
+    "namespace": "kube-system",
+    "name": "apiserver-c7uylvfxlbqccnk6myfkwetzze",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "удаление leases apiserver-c7uylvfxlbqccnk6myfkwetzze"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.692075Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "get",
+    "resource": "configmaps",
+    "namespace": "kube-system",
+    "name": "extension-apiserver-authentication",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.693737Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/leader-election",
+    "verb": "get",
+    "resource": "leases",
+    "namespace": "kube-system",
+    "name": "kube-controller-manager",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.694182Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "get",
+    "resource": "",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.695792Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "get",
+    "resource": "",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.695694Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.699521Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 200,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.699715Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "delete",
+    "resource": "leases",
+    "namespace": "kube-system",
+    "name": "apiserver-c7uylvfxlbqccnk6myfkwetzze",
+    "subresource": "",
+    "responseCode": 404,
+    "impersonatedUser": "",
+    "reasons": [
+      "удаление leases apiserver-c7uylvfxlbqccnk6myfkwetzze"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.726015Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "get",
+    "resource": "",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.731271Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "persistentvolumes",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.731334Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "persistentvolumes",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.731496Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "namespaces",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.731566Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "namespaces",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.731581Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "replicationcontrollers",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.731686Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "replicationcontrollers",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.731694Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "statefulsets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.731606Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "replicasets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.731765Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "statefulsets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.731773Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "replicasets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.731894Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "pods",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.731934Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "poddisruptionbudgets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.731954Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "pods",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.731989Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "poddisruptionbudgets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.731987Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "csinodes",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.732011Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "csistoragecapacities",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.732150Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "persistentvolumeclaims",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.732090Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "resourceslices",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.732215Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "persistentvolumeclaims",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.732226Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "volumeattachments",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.732228Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "resourceslices",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.732298Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "volumeattachments",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.732331Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "services",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.732370Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "services",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.732103Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "csinodes",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.732459Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "deviceclasses",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.732504Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "deviceclasses",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.732094Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "csistoragecapacities",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.732582Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "list",
+    "resource": "persistentvolumes",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.732387Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "nodes",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.732733Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "nodes",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.732634Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "storageclasses",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.732908Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "storageclasses",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.732944Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "csidrivers",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.732655Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "resourceclaims",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.732994Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "csidrivers",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.733054Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "resourceclaims",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.733704Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "list",
+    "resource": "namespaces",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.733910Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "watch",
+    "resource": "configmaps",
+    "namespace": "kube-system",
+    "name": "extension-apiserver-authentication",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.733986Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "watch",
+    "resource": "configmaps",
+    "namespace": "kube-system",
+    "name": "extension-apiserver-authentication",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.734549Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "list",
+    "resource": "poddisruptionbudgets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.734759Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "list",
+    "resource": "volumeattachments",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.735164Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "list",
+    "resource": "replicationcontrollers",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.735349Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "list",
+    "resource": "statefulsets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.735414Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "list",
+    "resource": "configmaps",
+    "namespace": "kube-system",
+    "name": "extension-apiserver-authentication",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.735424Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "list",
+    "resource": "services",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.735503Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "list",
+    "resource": "pods",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.736978Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "list",
+    "resource": "nodes",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.737082Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "list",
+    "resource": "deviceclasses",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.737287Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "list",
+    "resource": "persistentvolumeclaims",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.737327Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "list",
+    "resource": "resourceslices",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.737355Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "list",
+    "resource": "csidrivers",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.737424Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "list",
+    "resource": "csistoragecapacities",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.737424Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "list",
+    "resource": "replicasets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.737456Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "list",
+    "resource": "csinodes",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.737498Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "list",
+    "resource": "resourceclaims",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:57.737552Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "list",
+    "resource": "storageclasses",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.162451Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "get",
+    "resource": "",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.368366Z",
+    "user": "system:node:kind-control-plane",
+    "userAgent": "kubelet/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "pods",
+    "namespace": "kube-system",
+    "name": "kube-controller-manager-kind-control-plane",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.370061Z",
+    "user": "system:node:kind-control-plane",
+    "userAgent": "kubelet/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "pods",
+    "namespace": "kube-system",
+    "name": "kube-scheduler-kind-control-plane",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.371315Z",
+    "user": "system:node:kind-control-plane",
+    "userAgent": "kubelet/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "pods",
+    "namespace": "kube-system",
+    "name": "etcd-kind-control-plane",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.372465Z",
+    "user": "system:node:kind-control-plane",
+    "userAgent": "kubelet/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "pods",
+    "namespace": "kube-system",
+    "name": "kube-apiserver-kind-control-plane",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.596734Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "nodes",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.596813Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "nodes",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.598273Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "list",
+    "resource": "nodes",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.657864Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "statefulsets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.657978Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "statefulsets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.658866Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "list",
+    "resource": "statefulsets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.662405Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "get",
+    "resource": "",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.667891Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "services",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.667930Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "services",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.668564Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "list",
+    "resource": "services",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.713818Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "pods",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.713860Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "pods",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.714824Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "list",
+    "resource": "pods",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.719912Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "replicationcontrollers",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.719951Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "replicationcontrollers",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.720543Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "list",
+    "resource": "replicationcontrollers",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.783433Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "deviceclasses",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.783520Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "deviceclasses",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.784301Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "list",
+    "resource": "deviceclasses",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.803297Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "replicasets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.803337Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "replicasets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.804064Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "list",
+    "resource": "replicasets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.845940Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "csidrivers",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.845983Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "csidrivers",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.846700Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "list",
+    "resource": "csidrivers",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.859852Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "watch",
+    "resource": "configmaps",
+    "namespace": "kube-system",
+    "name": "extension-apiserver-authentication",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.859928Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "watch",
+    "resource": "configmaps",
+    "namespace": "kube-system",
+    "name": "extension-apiserver-authentication",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.860833Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "list",
+    "resource": "configmaps",
+    "namespace": "kube-system",
+    "name": "extension-apiserver-authentication",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.890790Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "persistentvolumes",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.890863Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "persistentvolumes",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.891572Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "list",
+    "resource": "persistentvolumes",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.979791Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.981727Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "cluster-admin",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.983390Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.985179Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:monitoring",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.987129Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.990212Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:discovery",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.992218Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.994203Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:basic-user",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:58.996169Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.000558Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:public-info-viewer",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.002144Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.004155Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:node-proxier",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.005875Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.007099Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "resourceslices",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.007166Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "watch",
+    "resource": "resourceslices",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.007894Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:kube-controller-manager",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.008033Z",
+    "user": "system:kube-scheduler",
+    "userAgent": "kube-scheduler/v1.35.0 (linux/amd64) kubernetes/6645204/scheduler",
+    "verb": "list",
+    "resource": "resourceslices",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.009365Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.012361Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:kube-dns",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.014061Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.016277Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:kube-scheduler",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.017890Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.019962Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:volume-scheduler",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.021489Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.023259Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:node",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.024817Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.027694Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:service-account-issuer-discovery",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.029820Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.031699Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:attachdetach-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.033664Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.035800Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:clusterrole-aggregation-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.037707Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.039762Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:cronjob-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.041900Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.044331Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:daemon-set-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.046172Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.049265Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:deployment-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.051226Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.053132Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:disruption-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.054902Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.056826Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:endpoint-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.058543Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.060300Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:endpointslice-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.061934Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.065024Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:endpointslicemirroring-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.066677Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.068421Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:expand-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.069945Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.071665Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:ephemeral-volume-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.073416Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.075358Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:resource-claim-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.076833Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.079794Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:generic-garbage-collector",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.081565Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.083412Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:horizontal-pod-autoscaler",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.085120Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.086780Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:job-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.088476Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.090887Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:namespace-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.092531Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.094354Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:node-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.095828Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.098896Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:persistent-volume-binder",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.100640Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.103376Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:pod-garbage-collector",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.105629Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.107656Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:replicaset-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.109744Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.112172Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:replication-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.114259Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.117891Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:resourcequota-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.121136Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.123259Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:route-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.124943Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.128010Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:service-account-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.129833Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.132097Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:service-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.133821Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.135887Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:service-cidrs-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.137848Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.140339Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:statefulset-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.142041Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.144061Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:ttl-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.145599Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.148813Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:certificate-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.150308Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.152433Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:pvc-protection-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.154265Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.156249Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:pv-protection-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.158025Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.159954Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:volumeattributesclass-protection-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.161583Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.164758Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:ttl-after-finished-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.166678Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.168576Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:root-ca-cert-publisher",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.170541Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.172517Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:validatingadmissionpolicy-status-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.174286Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.176519Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:legacy-service-account-token-cleaner",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.177982Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.181147Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:controller:selinux-warning-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.226230Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "rolebindings",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create rolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.228768Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "rolebindings",
+    "namespace": "kube-system",
+    "name": "system::extension-apiserver-authentication-reader",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create rolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.232327Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "rolebindings",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create rolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.235416Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "rolebindings",
+    "namespace": "kube-system",
+    "name": "system::leader-locking-kube-controller-manager",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create rolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.238528Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "rolebindings",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create rolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.240590Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "rolebindings",
+    "namespace": "kube-system",
+    "name": "system::leader-locking-kube-scheduler",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create rolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.244374Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "rolebindings",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create rolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.246566Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "rolebindings",
+    "namespace": "kube-system",
+    "name": "system:controller:bootstrap-signer",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create rolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.250473Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "rolebindings",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create rolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.252911Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "rolebindings",
+    "namespace": "kube-system",
+    "name": "system:controller:cloud-provider",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create rolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.256778Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "rolebindings",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create rolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.260954Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "rolebindings",
+    "namespace": "kube-system",
+    "name": "system:controller:token-cleaner",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create rolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.264453Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "rolebindings",
+    "namespace": "kube-public",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create rolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.267287Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "rolebindings",
+    "namespace": "kube-public",
+    "name": "system:controller:bootstrap-signer",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create rolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.670185Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.670637Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью ",
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.673987Z",
+    "user": "kubernetes-super-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.676851Z",
+    "user": "kubernetes-super-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "kubeadm:cluster-admins",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.684510Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "rolebindings",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create rolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.687172Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "rolebindings",
+    "namespace": "kube-system",
+    "name": "kubeadm:nodes-kubeadm-config",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create rolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.695746Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "rolebindings",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create rolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.698304Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "rolebindings",
+    "namespace": "kube-system",
+    "name": "kubeadm:kubelet-config",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create rolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.707486Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "get",
+    "resource": "secrets",
+    "namespace": "kube-system",
+    "name": "bootstrap-token-abcdef",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (get)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.708691Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "get",
+    "resource": "secrets",
+    "namespace": "kube-system",
+    "name": "bootstrap-token-abcdef",
+    "subresource": "",
+    "responseCode": 404,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (get)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.718464Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.721027Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "kubeadm:get-nodes",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.721745Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.725095Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "kubeadm:kubelet-bootstrap",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.725650Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.727759Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "kubeadm:node-autoapprove-bootstrap",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.728488Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T16:59:59.730500Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "kubeadm:node-autoapprove-certificate-rotation",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:00.066996Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "rolebindings",
+    "namespace": "kube-public",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create rolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:00.071125Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "rolebindings",
+    "namespace": "kube-public",
+    "name": "kubeadm:bootstrap-signer-clusterinfo",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create rolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:00.466092Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:00.468841Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "system:coredns",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:00.470021Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:00.472940Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "coredns",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount coredns"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:00.511554Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:00.515175Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "kube-proxy",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount kube-proxy"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:00.666806Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:00.670129Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "kubeadm:node-proxier",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:01.066556Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "rolebindings",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create rolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:01.069911Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubeadm/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "rolebindings",
+    "namespace": "kube-system",
+    "name": "kube-proxy",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create rolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:01.463289Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:01.467481Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "node-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount node-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:01.472122Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:01.474433Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "service-cidrs-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount service-cidrs-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:01.478219Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:01.480655Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "endpointslice-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount endpointslice-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:01.484993Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:01.487571Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "generic-garbage-collector",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount generic-garbage-collector"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:01.494254Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:01.496411Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "deployment-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount deployment-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:01.501168Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:01.504048Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "cronjob-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount cronjob-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:01.511263Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:01.514429Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "certificate-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount certificate-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:01.523491Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "node-controller",
+    "subresource": "token",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount node-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:01.526144Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "node-controller",
+    "subresource": "token",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount node-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:01.538559Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:01.541506Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "replication-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount replication-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:01.652634Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:01.656347Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "persistent-volume-binder",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount persistent-volume-binder"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:01.802187Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:01.805426Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "ttl-after-finished-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount ttl-after-finished-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:01.952743Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:01.956539Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "ephemeral-volume-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount ephemeral-volume-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:02.103209Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:02.108423Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "resourcequota-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount resourcequota-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:02.148617Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubectl/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:02.151813Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubectl/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "kindnet",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:02.194188Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubectl/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:02.197699Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubectl/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "kindnet",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount kindnet"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:02.252599Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "resourcequota-controller",
+    "subresource": "token",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount resourcequota-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:02.256020Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "resourcequota-controller",
+    "subresource": "token",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount resourcequota-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:02.402920Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:02.406997Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "job-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount job-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:02.552689Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:02.557137Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "disruption-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount disruption-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:02.623065Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubectl/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "local-path-storage",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:02.626043Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubectl/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "local-path-storage",
+    "name": "local-path-provisioner-service-account",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount local-path-provisioner-service-account"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:02.643473Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubectl/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "rolebindings",
+    "namespace": "local-path-storage",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create rolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:02.648021Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubectl/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "rolebindings",
+    "namespace": "local-path-storage",
+    "name": "local-path-provisioner-bind",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create rolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:02.650945Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubectl/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:02.654224Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubectl/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "clusterrolebindings",
+    "namespace": "",
+    "name": "local-path-provisioner-bind",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create clusterrolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:02.753124Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:02.757281Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "root-ca-cert-publisher",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount root-ca-cert-publisher"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:02.902979Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:02.906844Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "daemon-set-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount daemon-set-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:03.053091Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:03.057031Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "replicaset-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount replicaset-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:03.202146Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:03.205804Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "ttl-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount ttl-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:03.352257Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:03.355440Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "attachdetach-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount attachdetach-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:03.502733Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:03.506149Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "pv-protection-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount pv-protection-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:03.652638Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:03.655649Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "volumeattributesclass-protection-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount volumeattributesclass-protection-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:03.802174Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:03.805366Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "endpoint-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount endpoint-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:03.952492Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:03.955038Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "legacy-service-account-token-cleaner",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount legacy-service-account-token-cleaner"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:04.102390Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:04.105659Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "validatingadmissionpolicy-status-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount validatingadmissionpolicy-status-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:04.301982Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:04.306966Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "pod-garbage-collector",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount pod-garbage-collector"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:04.452027Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:04.455325Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "service-account-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount service-account-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:04.602137Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:04.605262Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "horizontal-pod-autoscaler",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount horizontal-pod-autoscaler"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:04.802351Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:04.805556Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "pvc-protection-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount pvc-protection-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:04.952872Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:04.956688Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "endpointslicemirroring-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount endpointslicemirroring-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:05.102806Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:05.106284Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "namespace-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount namespace-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:05.202295Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "namespace-controller",
+    "subresource": "token",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount namespace-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:05.204723Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "namespace-controller",
+    "subresource": "token",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount namespace-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:05.402294Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:05.405713Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "token-cleaner",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount token-cleaner"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:05.552264Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:05.555362Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "expand-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount expand-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:05.702728Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:05.705914Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "clusterrole-aggregation-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount clusterrole-aggregation-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:05.852655Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:05.856133Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "resource-claim-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount resource-claim-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:06.002708Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:06.005652Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "statefulset-controller",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount statefulset-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:06.152338Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:06.155831Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "bootstrap-signer",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount bootstrap-signer"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:06.208322Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/shared-informers",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:06.209548Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/shared-informers",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 200,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:06.302803Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "generic-garbage-collector",
+    "subresource": "token",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount generic-garbage-collector"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:06.305400Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "generic-garbage-collector",
+    "subresource": "token",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount generic-garbage-collector"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:06.953441Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "service-account-controller",
+    "subresource": "token",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount service-account-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:06.955784Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "service-account-controller",
+    "subresource": "token",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount service-account-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:06.956420Z",
+    "user": "system:serviceaccount:kube-system:service-account-controller",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/system:serviceaccount:kube-system:service-account-controller",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "local-path-storage",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:06.960937Z",
+    "user": "system:serviceaccount:kube-system:service-account-controller",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/system:serviceaccount:kube-system:service-account-controller",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "local-path-storage",
+    "name": "default",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount default"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:06.961876Z",
+    "user": "system:serviceaccount:kube-system:service-account-controller",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/system:serviceaccount:kube-system:service-account-controller",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "default",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:06.964330Z",
+    "user": "system:serviceaccount:kube-system:service-account-controller",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/system:serviceaccount:kube-system:service-account-controller",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "default",
+    "name": "default",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount default"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:06.965005Z",
+    "user": "system:serviceaccount:kube-system:service-account-controller",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/system:serviceaccount:kube-system:service-account-controller",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-node-lease",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:06.967161Z",
+    "user": "system:serviceaccount:kube-system:service-account-controller",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/system:serviceaccount:kube-system:service-account-controller",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-node-lease",
+    "name": "default",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount default"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:06.967639Z",
+    "user": "system:serviceaccount:kube-system:service-account-controller",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/system:serviceaccount:kube-system:service-account-controller",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-public",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:06.969810Z",
+    "user": "system:serviceaccount:kube-system:service-account-controller",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/system:serviceaccount:kube-system:service-account-controller",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-public",
+    "name": "default",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount default"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:06.970589Z",
+    "user": "system:serviceaccount:kube-system:service-account-controller",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/system:serviceaccount:kube-system:service-account-controller",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:06.972599Z",
+    "user": "system:serviceaccount:kube-system:service-account-controller",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/system:serviceaccount:kube-system:service-account-controller",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "default",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount default"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:07.002626Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "certificate-controller",
+    "subresource": "token",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount certificate-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:07.005178Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "certificate-controller",
+    "subresource": "token",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount certificate-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:07.052678Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "ttl-controller",
+    "subresource": "token",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount ttl-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:07.055565Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "ttl-controller",
+    "subresource": "token",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount ttl-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:07.102145Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "bootstrap-signer",
+    "subresource": "token",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount bootstrap-signer"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:07.104645Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "bootstrap-signer",
+    "subresource": "token",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount bootstrap-signer"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:07.152194Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "endpoint-controller",
+    "subresource": "token",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount endpoint-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:07.154736Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "endpoint-controller",
+    "subresource": "token",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount endpoint-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:07.202485Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "root-ca-cert-publisher",
+    "subresource": "token",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount root-ca-cert-publisher"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:07.205044Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "root-ca-cert-publisher",
+    "subresource": "token",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount root-ca-cert-publisher"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:07.252243Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "legacy-service-account-token-cleaner",
+    "subresource": "token",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount legacy-service-account-token-cleaner"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:07.254657Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "legacy-service-account-token-cleaner",
+    "subresource": "token",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount legacy-service-account-token-cleaner"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:07.303199Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "clusterrole-aggregation-controller",
+    "subresource": "token",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount clusterrole-aggregation-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:07.307729Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "clusterrole-aggregation-controller",
+    "subresource": "token",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount clusterrole-aggregation-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:07.352735Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "service-cidrs-controller",
+    "subresource": "token",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount service-cidrs-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:07.355408Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "service-cidrs-controller",
+    "subresource": "token",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount service-cidrs-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:07.402671Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "endpointslice-controller",
+    "subresource": "token",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount endpointslice-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:07.406157Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "endpointslice-controller",
+    "subresource": "token",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount endpointslice-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:07.452842Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "deployment-controller",
+    "subresource": "token",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount deployment-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:07.455796Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "deployment-controller",
+    "subresource": "token",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount deployment-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:07.502703Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "daemon-set-controller",
+    "subresource": "token",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount daemon-set-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:07.505343Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "daemon-set-controller",
+    "subresource": "token",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount daemon-set-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:07.602771Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "replicaset-controller",
+    "subresource": "token",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount replicaset-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:07.605451Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/kube-controller-manager",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "replicaset-controller",
+    "subresource": "token",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount replicaset-controller"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:07.683468Z",
+    "user": "system:node:kind-control-plane",
+    "userAgent": "kubelet/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "kube-proxy",
+    "subresource": "token",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount kube-proxy"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:07.683462Z",
+    "user": "system:node:kind-control-plane",
+    "userAgent": "kubelet/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "kindnet",
+    "subresource": "token",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount kindnet"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:07.686919Z",
+    "user": "system:node:kind-control-plane",
+    "userAgent": "kubelet/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "kube-proxy",
+    "subresource": "token",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount kube-proxy"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:07.687184Z",
+    "user": "system:node:kind-control-plane",
+    "userAgent": "kubelet/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "kindnet",
+    "subresource": "token",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount kindnet"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:20.026770Z",
+    "user": "system:node:kind-control-plane",
+    "userAgent": "kubelet/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "coredns",
+    "subresource": "token",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount coredns"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:20.026769Z",
+    "user": "system:node:kind-control-plane",
+    "userAgent": "kubelet/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "coredns",
+    "subresource": "token",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount coredns"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:20.026866Z",
+    "user": "system:node:kind-control-plane",
+    "userAgent": "kubelet/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "local-path-storage",
+    "name": "local-path-provisioner-service-account",
+    "subresource": "token",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount local-path-provisioner-service-account"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:20.030400Z",
+    "user": "system:node:kind-control-plane",
+    "userAgent": "kubelet/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "coredns",
+    "subresource": "token",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount coredns"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:20.030523Z",
+    "user": "system:node:kind-control-plane",
+    "userAgent": "kubelet/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "kube-system",
+    "name": "coredns",
+    "subresource": "token",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount coredns"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:00:20.030964Z",
+    "user": "system:node:kind-control-plane",
+    "userAgent": "kubelet/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "local-path-storage",
+    "name": "local-path-provisioner-service-account",
+    "subresource": "token",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount local-path-provisioner-service-account"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:06:09.872752Z",
+    "user": "system:serviceaccount:kube-system:service-account-controller",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/system:serviceaccount:kube-system:service-account-controller",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "secure-ops",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:06:09.875632Z",
+    "user": "system:serviceaccount:kube-system:service-account-controller",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/system:serviceaccount:kube-system:service-account-controller",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "secure-ops",
+    "name": "default",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount default"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:06:10.145169Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubectl.exe/v1.34.1 (windows/amd64) kubernetes/93248f9",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "secure-ops",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:06:10.147691Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubectl.exe/v1.34.1 (windows/amd64) kubernetes/93248f9",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "secure-ops",
+    "name": "monitoring",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount monitoring"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:06:10.620734Z",
+    "user": "system:node:kind-control-plane",
+    "userAgent": "kubelet/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "secure-ops",
+    "name": "default",
+    "subresource": "token",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount default"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:06:10.625334Z",
+    "user": "system:node:kind-control-plane",
+    "userAgent": "kubelet/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "secure-ops",
+    "name": "default",
+    "subresource": "token",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount default"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:06:10.648117Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubectl.exe/v1.34.1 (windows/amd64) kubernetes/93248f9",
+    "verb": "list",
+    "resource": "secrets",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (list)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:06:10.651214Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubectl.exe/v1.34.1 (windows/amd64) kubernetes/93248f9",
+    "verb": "list",
+    "resource": "secrets",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 200,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (list)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:06:10.792337Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubectl.exe/v1.34.1 (windows/amd64) kubernetes/93248f9",
+    "verb": "list",
+    "resource": "secrets",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (list)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:06:10.793027Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubectl.exe/v1.34.1 (windows/amd64) kubernetes/93248f9",
+    "verb": "list",
+    "resource": "secrets",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "system:serviceaccount:secure-ops:monitoring",
+    "reasons": [
+      "доступ к secrets (list)",
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:06:11.225500Z",
+    "user": "system:node:kind-control-plane",
+    "userAgent": "kubelet/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "secure-ops",
+    "name": "default",
+    "subresource": "token",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount default"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:06:11.229707Z",
+    "user": "system:node:kind-control-plane",
+    "userAgent": "kubelet/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "secure-ops",
+    "name": "default",
+    "subresource": "token",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount default"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:06:11.623953Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubectl.exe/v1.34.1 (windows/amd64) kubernetes/93248f9",
+    "verb": "create",
+    "resource": "rolebindings",
+    "namespace": "secure-ops",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "create rolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:06:11.626717Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubectl.exe/v1.34.1 (windows/amd64) kubernetes/93248f9",
+    "verb": "create",
+    "resource": "rolebindings",
+    "namespace": "secure-ops",
+    "name": "escalate-binding",
+    "subresource": "",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "create rolebindings с ролью "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:07:10.673517Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 200,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:07:10.674153Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:07:10.674596Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 200,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:08:50.404952Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/shared-informers",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 200,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:08:50.405763Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/shared-informers",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:08:50.406426Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/shared-informers",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 200,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:14:13.656317Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 200,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:14:13.657141Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:14:13.657586Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 200,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:18:28.821380Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/shared-informers",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 200,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:18:28.822274Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/shared-informers",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:18:28.822856Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/shared-informers",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 200,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:19:30.459280Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 200,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:19:30.460076Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:19:30.460584Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 200,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:24:15.663329Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/shared-informers",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 200,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:24:15.664187Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/shared-informers",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:24:15.664837Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/shared-informers",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 200,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:24:49.230712Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 200,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:24:49.231396Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:24:49.231735Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 200,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:30:09.455347Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/shared-informers",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 200,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:30:09.456078Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/shared-informers",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:30:09.456678Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/shared-informers",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 200,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:30:58.080536Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 200,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:30:58.081470Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:30:58.081990Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 200,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:36:43.132903Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubectl.exe/v1.34.1 (windows/amd64) kubernetes/93248f9",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "secure-ops",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:36:43.136844Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubectl.exe/v1.34.1 (windows/amd64) kubernetes/93248f9",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "secure-ops",
+    "name": "monitoring",
+    "subresource": "",
+    "responseCode": 409,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount monitoring"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:36:43.583592Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubectl.exe/v1.34.1 (windows/amd64) kubernetes/93248f9",
+    "verb": "list",
+    "resource": "secrets",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (list)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:36:43.585429Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubectl.exe/v1.34.1 (windows/amd64) kubernetes/93248f9",
+    "verb": "list",
+    "resource": "secrets",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 200,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (list)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:36:43.694126Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubectl.exe/v1.34.1 (windows/amd64) kubernetes/93248f9",
+    "verb": "list",
+    "resource": "secrets",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (list)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:36:43.694713Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubectl.exe/v1.34.1 (windows/amd64) kubernetes/93248f9",
+    "verb": "list",
+    "resource": "secrets",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 403,
+    "impersonatedUser": "system:serviceaccount:secure-ops:monitoring",
+    "reasons": [
+      "доступ к secrets (list)",
+      "ошибка авторизации (403)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:36:51.279235Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/shared-informers",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 200,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:36:51.280320Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/shared-informers",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:36:51.280908Z",
+    "user": "system:kube-controller-manager",
+    "userAgent": "kube-controller-manager/v1.35.0 (linux/amd64) kubernetes/6645204/shared-informers",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 200,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:36:55.811886Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 200,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:36:55.812495Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:36:55.812950Z",
+    "user": "system:apiserver",
+    "userAgent": "kube-apiserver/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "watch",
+    "resource": "secrets",
+    "namespace": "",
+    "name": "",
+    "subresource": "",
+    "responseCode": 200,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (watch)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:40:17.581922Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubectl.exe/v1.34.1 (windows/amd64) kubernetes/93248f9",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "secure-ops",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount "
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:40:17.587737Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubectl.exe/v1.34.1 (windows/amd64) kubernetes/93248f9",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "secure-ops",
+    "name": "monitoring",
+    "subresource": "",
+    "responseCode": 409,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount monitoring"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:40:17.687187Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubectl.exe/v1.34.1 (windows/amd64) kubernetes/93248f9",
+    "verb": "delete",
+    "resource": "pods",
+    "namespace": "secure-ops",
+    "name": "attacker-pod",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "удаление pods attacker-pod"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:40:17.696053Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubectl.exe/v1.34.1 (windows/amd64) kubernetes/93248f9",
+    "verb": "delete",
+    "resource": "pods",
+    "namespace": "secure-ops",
+    "name": "attacker-pod",
+    "subresource": "",
+    "responseCode": 200,
+    "impersonatedUser": "",
+    "reasons": [
+      "удаление pods attacker-pod"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:40:18.103461Z",
+    "user": "system:node:kind-control-plane",
+    "userAgent": "kubelet/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "secure-ops",
+    "name": "default",
+    "subresource": "token",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount default"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:40:18.107482Z",
+    "user": "system:node:kind-control-plane",
+    "userAgent": "kubelet/v1.35.0 (linux/amd64) kubernetes/6645204",
+    "verb": "create",
+    "resource": "serviceaccounts",
+    "namespace": "secure-ops",
+    "name": "default",
+    "subresource": "token",
+    "responseCode": 201,
+    "impersonatedUser": "",
+    "reasons": [
+      "создание ServiceAccount default"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:40:18.150743Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubectl.exe/v1.34.1 (windows/amd64) kubernetes/93248f9",
+    "verb": "list",
+    "resource": "secrets",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 0,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (list)"
+    ]
+  },
+  {
+    "timestamp": "2026-04-15T17:40:18.153372Z",
+    "user": "kubernetes-admin",
+    "userAgent": "kubectl.exe/v1.34.1 (windows/amd64) kubernetes/93248f9",
+    "verb": "list",
+    "resource": "secrets",
+    "namespace": "kube-system",
+    "name": "",
+    "subresource": "",
+    "responseCode": 200,
+    "impersonatedUser": "",
+    "reasons": [
+      "доступ к secrets (list)"
+    ]
+  }
+]

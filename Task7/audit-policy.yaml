@@ -1,0 +1,29 @@
+apiVersion: audit.k8s.io/v1
+kind: Policy
+rules:
+  # Логируем все операции с подами
+  - level: RequestResponse
+    verbs: ["create", "update", "patch", "delete"]
+    resources:
+      - group: ""
+        resources: ["pods"]
+  # Логируем ошибки валидации
+  - level: RequestResponse
+    verbs: ["create", "update", "patch"]
+    resources:
+      - group: ""
+        resources: ["pods"]
+    # Логируем только если есть ошибки
+    omitStages:
+      - "RequestReceived"
+  # Логируем все действия в audit-zone
+  - level: RequestResponse
+    namespaces: ["audit-zone"]
+    resources:
+      - group: "*"
+        resources: ["*"]
+  # Логируем все остальное на уровне метаданных
+  - level: Metadata
+    resources:
+      - group: "*"
+        resources: ["*"]
