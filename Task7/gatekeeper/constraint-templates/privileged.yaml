@@ -1,0 +1,23 @@
+apiVersion: templates.gatekeeper.sh/v1
+kind: ConstraintTemplate
+metadata:
+  name: privilegedpods
+spec:
+  crd:
+    spec:
+      names:
+        kind: PrivilegedPods
+  targets:
+    - target: admission.k8s.gatekeeper.sh
+      rego: |
+        package privilegedpods
+        violation[{"msg": msg}] {
+          container := input.review.object.spec.containers[_]
+          container.securityContext.privileged == true
+          msg := sprintf("Container '%v' uses privileged mode, which is forbidden", [container.name])
+        }
+        violation[{"msg": msg}] {
+          container := input.review.object.spec.initContainers[_]
+          container.securityContext.privileged == true
+          msg := sprintf("InitContainer '%v' uses privileged mode, which is forbidden", [container.name])
+        }

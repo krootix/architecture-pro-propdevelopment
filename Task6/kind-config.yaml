@@ -1,0 +1,14 @@
+﻿kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+nodes:
+- role: control-plane
+  extraMounts:
+    - hostPath: D:\study\labs\lab5\architecture-pro-propdevelopment\Task6\audit-config
+      containerPath: /etc/kubernetes/audit
+  kubeadmConfigPatches:
+    - |
+      kind: ClusterConfiguration
+      apiServer:
+        extraArgs:
+          audit-policy-file: /etc/kubernetes/audit/audit-policy.yaml
+          audit-log-path: /var/log/audit.log
